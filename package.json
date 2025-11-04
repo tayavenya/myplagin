@@ -1,0 +1,19 @@
+{
+    "name": "code-complexity",
+    "version": "1.0.0", 
+    "main": "extension.js",
+    "engines": {"vscode": "^1.74.0"},
+    "activationEvents": [
+        "onCommand:complexity.analyze",
+        "onLanguage:javascript",
+        "onLanguage:typescript", 
+        "onLanguage:cpp",
+        "onLanguage:c"
+    ],
+    "contributes": {
+        "commands": [{
+            "command": "complexity.analyze",
+            "title": "Анализ сложности кода"
+        }]
+    }
+}
